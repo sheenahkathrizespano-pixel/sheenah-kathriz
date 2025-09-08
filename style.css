@@ -1,0 +1,253 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #222;
+}
+
+
+.wrap {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+
+header {
+  background: #D98B8B;
+  border-bottom: 1px solid #eee;
+  padding: 1rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+  font-family: "Playfair Display", serif;
+}
+
+.brand .dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: #df9999;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.links a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #444;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: #ff4081;
+}
+
+.links .btn {
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  border: 1px solid #ff4081;
+  color: #ff4081;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.links .btn:hover {
+  background: #df9999;
+  color: #fff;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin: 2rem 0;
+  padding: 2rem;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #df9999, #df9999);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.hero-left h1 {
+  font-size: 2.5rem;
+  margin: 1rem 0;
+  font-family: "Playfair Display", serif;
+  color: #222;
+}
+
+.hero-left .tagline {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #555;
+}
+
+.chip {
+  display: inline-block;
+  background: #df9999;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  margin: 0.2rem;
+  font-size: 0.85rem;
+}
+
+
+.cta .btn {
+  margin-right: 0.5rem;
+  background: linear-gradient(135deg, #df9999, #df9999);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(255,64,129,0.3);
+  transition: 0.3s ease;
+}
+
+.cta .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(255,64,129,0.4);
+}
+
+.cta .btn.outline {
+  background: transparent;
+  border: 1px solid #ff4081;
+  color: #ff4081;
+}
+
+.cta .btn.outline:hover {
+  background: #ff4081;
+  color: #fff;
+}
+
+
+.card {
+  background: #df9999;
+  padding: 1.2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.measure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.measure {
+  background: #df9999;
+  padding: 0.8rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.measure .label {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.measure .val {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.grid img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(180, 1, 31, 0.39);
+}
+
+
+form .field {
+  margin-bottom: 1rem;
+}
+
+form label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background: linear-gradient(135deg, #df999d, #df9999);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  color: #fff;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(245, 4, 84, 0.3);
+}
+
+
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.85rem;
+  color: #fff;
+  background: linear-gradient(135deg, #df9999, #df9999);
+
+}
+
+  .hero img {
+  width: 200px;
+  height: auto;   
+  border-radius: 50%; 
+  margin: 20px auto;
+  display: block;
+}
+
